@@ -1,0 +1,832 @@
+[
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "AddUpdateDepartment",
+    "RelativePath": "api/Admin/AddUpdateDepartment",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Department",
+        "Type": "Visitor_Pass_Api.View_Models.DepartmentViewModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "AddUpdateRole",
+    "RelativePath": "api/Admin/AddUpdateRole",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Role",
+        "Type": "Visitor_Pass_Api.View_Models.RoleViewModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "AddUpdateUser",
+    "RelativePath": "api/Admin/AddUpdateUser",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "UserVm",
+        "Type": "Visitor_Pass_Api.View_Models.UserViewModels",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "DeleteDepartment",
+    "RelativePath": "api/Admin/DeleteDepartment/{Id}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "DeleteRole",
+    "RelativePath": "api/Admin/DeleteRole/{RoleID}/{UserId}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "RoleID",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "UserId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "DeleteUser",
+    "RelativePath": "api/Admin/DeleteUser/{Userid}/{Unitid}",
+    "HttpMethod": "DELETE",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Userid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "Unitid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "ForgotPassword",
+    "RelativePath": "api/Admin/ForgotPassword",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "UNITID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "UserName",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "GET_DepartmentDD",
+    "RelativePath": "api/Admin/GET_DepartmentDD",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "Get_SecurityValidate",
+    "RelativePath": "api/Admin/Get_SecurityValidate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "UserName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Password",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "Get_UserValidate",
+    "RelativePath": "api/Admin/Get_UserValidate",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "UserName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Password",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "GetDepartmentById",
+    "RelativePath": "api/Admin/GetDepartmentById/{Id}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Id",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "GetDepartmentList",
+    "RelativePath": "api/Admin/GetDepartmentList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "GetlistofUser",
+    "RelativePath": "api/Admin/GetlistofUser/{Unitid}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Unitid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "GetRolebyID",
+    "RelativePath": "api/Admin/GetRolebyID/{Roleid}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Roleid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "GetRoleList",
+    "RelativePath": "api/Admin/GetRoleList",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "GetUnit",
+    "RelativePath": "api/Admin/GetUnit",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "GetUserByid",
+    "RelativePath": "api/Admin/GetUserByid/{unitid}/{UserId}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "unitid",
+        "Type": "System.Int32",
+        "IsRequired": true
+      },
+      {
+        "Name": "UserId",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "GetUserEmailByUserID",
+    "RelativePath": "api/Admin/GetUserEmailByUserID",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "userId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "GetUsersByDepartment",
+    "RelativePath": "api/Admin/GetUsersByDepartment",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "deptId",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "GetVisitorsByLoggedInUser",
+    "RelativePath": "api/Admin/GetVisitorsByLoggedInUser",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "LoggedInUserID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageNumber",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "PageSize",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.VisitorController.AdminController",
+    "Method": "ProcessApproval",
+    "RelativePath": "api/Admin/ProcessApproval",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "vm",
+        "Type": "Visitor_Pass_Api.View_Models.ProcessApprovalViewModel",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.Visitor_Controller.VisitorModuleController",
+    "Method": "AddCheckIn",
+    "RelativePath": "api/VisitorModule/AddCheckIn",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Visitor_Pass_Api.View_Models.CheckInRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.Visitor_Controller.VisitorModuleController",
+    "Method": "AddCheckOut",
+    "RelativePath": "api/VisitorModule/AddCheckOut",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "request",
+        "Type": "Visitor_Pass_Api.View_Models.CheckOutRequest",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.Visitor_Controller.VisitorModuleController",
+    "Method": "AddUpdateVisitor",
+    "RelativePath": "api/VisitorModule/AddUpdateVisitor",
+    "HttpMethod": "POST",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "VisitorID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "VisitorCode",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "FullName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "MobileNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Company",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Address",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "IDProofTypeID",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "IDNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "VehicleNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "PhotoPath",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "IsBlacklisted",
+        "Type": "System.Boolean",
+        "IsRequired": false
+      },
+      {
+        "Name": "Message",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "UnitID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "DeptID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "GateID",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "PersonToMeetUserID",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "PersonToMeetName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "PurposeOfVisit",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "VisitType",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "StartDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "EndDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "CreatedByUserID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "TeamMembersJson",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "DevicesJson",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "photo",
+        "Type": "Microsoft.AspNetCore.Http.IFormFile",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.Visitor_Controller.VisitorModuleController",
+    "Method": "DepartmentVisitReport",
+    "RelativePath": "api/VisitorModule/DepartmentVisitReport",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "DeptID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "StartDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      },
+      {
+        "Name": "EndDate",
+        "Type": "System.DateTime",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.Visitor_Controller.VisitorModuleController",
+    "Method": "GET_GateDD",
+    "RelativePath": "api/VisitorModule/GET_GateDD",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.Visitor_Controller.VisitorModuleController",
+    "Method": "GetVisitDetail",
+    "RelativePath": "api/VisitorModule/GetVisitDetail/{VisitID}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "VisitID",
+        "Type": "System.Int32",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.Visitor_Controller.VisitorModuleController",
+    "Method": "GetVisitorActions",
+    "RelativePath": "api/VisitorModule/GetVisitorActions",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "VisitID",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.Visitor_Controller.VisitorModuleController",
+    "Method": "GetVisitorDashboard",
+    "RelativePath": "api/VisitorModule/GetVisitorDashboard",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Unitid",
+        "Type": "System.Nullable\u00601[[System.Int32, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "SearchText",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "FromDate",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      },
+      {
+        "Name": "ToDate",
+        "Type": "System.Nullable\u00601[[System.DateTime, System.Private.CoreLib, Version=6.0.0.0, Culture=neutral, PublicKeyToken=7cec85d7bea7798e]]",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.Visitor_Controller.VisitorModuleController",
+    "Method": "HostRaisesEmergencyVisit",
+    "RelativePath": "api/VisitorModule/HostRaisesEmergencyVisit",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "VisitorID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "FullName",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "MobileNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Email",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Company",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "IDProofTypeID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "IDNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "VehicleNumber",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "UnitID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "DeptID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "GateID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "PurposeOfVisit",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "EmergencyReason",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "HostUserID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.Visitor_Controller.VisitorModuleController",
+    "Method": "ProcessEmailApproval",
+    "RelativePath": "api/VisitorModule/ProcessEmailApproval",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "Token",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "Decision",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "RejectionReason",
+        "Type": "System.String",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.Visitor_Controller.VisitorModuleController",
+    "Method": "SearchVisitor",
+    "RelativePath": "api/VisitorModule/SearchVisitor/{SearchTerm}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "SearchTerm",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.Visitor_Controller.VisitorModuleController",
+    "Method": "SendApprovalRequest",
+    "RelativePath": "api/VisitorModule/SendApprovalRequest",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "VisitID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "SentBySecurityID",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "IsEmergency",
+        "Type": "System.Int32",
+        "IsRequired": false
+      },
+      {
+        "Name": "EmergencyReason",
+        "Type": "System.String",
+        "IsRequired": false
+      },
+      {
+        "Name": "TokenValidMinutes",
+        "Type": "System.Int32",
+        "IsRequired": false
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.Visitor_Controller.VisitorModuleController",
+    "Method": "SendMail",
+    "RelativePath": "api/VisitorModule/SendMail/{fromEmail}/{toEmail}/{VisitorName}",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [
+      {
+        "Name": "fromEmail",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "toEmail",
+        "Type": "System.String",
+        "IsRequired": true
+      },
+      {
+        "Name": "VisitorName",
+        "Type": "System.String",
+        "IsRequired": true
+      }
+    ],
+    "ReturnTypes": []
+  },
+  {
+    "ContainingType": "Visitor_Pass_Api.Controllers.WeatherForecastController",
+    "Method": "Get",
+    "RelativePath": "WeatherForecast",
+    "HttpMethod": "GET",
+    "IsController": true,
+    "Order": 0,
+    "Parameters": [],
+    "ReturnTypes": [
+      {
+        "Type": "System.Collections.Generic.IEnumerable\u00601[[Visitor_Pass_Api.WeatherForecast, Visitor_Pass_Api, Version=1.0.0.0, Culture=neutral, PublicKeyToken=null]]",
+        "MediaTypes": [
+          "text/plain",
+          "application/json",
+          "text/json"
+        ],
+        "StatusCode": 200
+      }
+    ],
+    "EndpointName": "GetWeatherForecast"
+  }
+]

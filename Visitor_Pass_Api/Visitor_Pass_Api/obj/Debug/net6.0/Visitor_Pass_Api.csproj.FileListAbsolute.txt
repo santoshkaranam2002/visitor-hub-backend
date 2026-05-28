@@ -1,0 +1,88 @@
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\appsettings.Development.json
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\appsettings.json
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Visitor_Pass_Api.staticwebassets.runtime.json
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Visitor_Pass_Api.staticwebassets.endpoints.json
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Visitor_Pass_Api.exe
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Visitor_Pass_Api.deps.json
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Visitor_Pass_Api.runtimeconfig.json
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Visitor_Pass_Api.dll
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Visitor_Pass_Api.pdb
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Dapper.dll
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Microsoft.OpenApi.dll
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\System.Data.SqlClient.dll
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.csproj.AssemblyReference.cache
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\rpswa.dswa.cache.json
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.GeneratedMSBuildEditorConfig.editorconfig
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.AssemblyInfoInputs.cache
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.AssemblyInfo.cs
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.csproj.CoreCompileInputs.cache
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.MvcApplicationPartsAssemblyInfo.cs
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.MvcApplicationPartsAssemblyInfo.cache
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\rjimswa.dswa.cache.json
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\scopedcss\bundle\Visitor_Pass_Api.styles.css
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\staticwebassets.build.json
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\staticwebassets.build.json.cache
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\staticwebassets.development.json
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_.64B543D9.Up2Date
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.dll
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\refint\Visitor_Pass_Api.dll
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.pdb
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.genruntimeconfig.cache
+E:\Tharuni\VISITOR PASS\Visitor_Pass_Api@22-05-2026\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\ref\Visitor_Pass_Api.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\appsettings.Development.json
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\appsettings.json
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Visitor_Pass_Api.staticwebassets.runtime.json
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Visitor_Pass_Api.staticwebassets.endpoints.json
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Visitor_Pass_Api.exe
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Visitor_Pass_Api.deps.json
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Visitor_Pass_Api.runtimeconfig.json
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Visitor_Pass_Api.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Visitor_Pass_Api.pdb
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Dapper.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Microsoft.Bcl.AsyncInterfaces.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Microsoft.OpenApi.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Swashbuckle.AspNetCore.Swagger.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerGen.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\Swashbuckle.AspNetCore.SwaggerUI.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\System.Data.SqlClient.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\runtimes\win-arm64\native\sni.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\runtimes\win-x64\native\sni.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\runtimes\win-x86\native\sni.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\runtimes\unix\lib\net6.0\System.Data.SqlClient.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\bin\Debug\net6.0\runtimes\win\lib\net6.0\System.Data.SqlClient.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.csproj.AssemblyReference.cache
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\rpswa.dswa.cache.json
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.GeneratedMSBuildEditorConfig.editorconfig
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.AssemblyInfoInputs.cache
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.AssemblyInfo.cs
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.csproj.CoreCompileInputs.cache
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.MvcApplicationPartsAssemblyInfo.cs
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.MvcApplicationPartsAssemblyInfo.cache
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\rjimswa.dswa.cache.json
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\rjsmrazor.dswa.cache.json
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\rjsmcshtml.dswa.cache.json
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\scopedcss\bundle\Visitor_Pass_Api.styles.css
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\staticwebassets.build.json
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\staticwebassets.build.json.cache
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\staticwebassets.development.json
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\staticwebassets.build.endpoints.json
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\staticwebassets.upToDateCheck.txt
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_.64B543D9.Up2Date
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\refint\Visitor_Pass_Api.dll
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.pdb
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\Visitor_Pass_Api.genruntimeconfig.cache
+C:\santoshnew\Visitor_Pass_Api_28May\Visitor_Pass_Api\Visitor_Pass_Api\obj\Debug\net6.0\ref\Visitor_Pass_Api.dll

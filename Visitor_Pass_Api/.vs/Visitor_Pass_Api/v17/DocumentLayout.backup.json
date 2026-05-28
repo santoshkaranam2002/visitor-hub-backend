@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|c:\\santoshnew\\visitor_pass_api_28may\\visitor_pass_api\\visitor_pass_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|solutionrelative:visitor_pass_api\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|c:\\santoshnew\\visitor_pass_api_28may\\visitor_pass_api\\visitor_pass_api\\controllers\\visitor controller\\visitormodulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|solutionrelative:visitor_pass_api\\controllers\\visitor controller\\visitormodulecontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|c:\\santoshnew\\visitor_pass_api_28may\\visitor_pass_api\\visitor_pass_api\\services\\visitorservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|solutionrelative:visitor_pass_api\\services\\visitorservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|c:\\santoshnew\\visitor_pass_api_28may\\visitor_pass_api\\visitor_pass_api\\controllers\\visitor controller\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|solutionrelative:visitor_pass_api\\controllers\\visitor controller\\admincontroller.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|c:\\santoshnew\\visitor_pass_api_28may\\visitor_pass_api\\visitor_pass_api\\services\\ivisitorservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|solutionrelative:visitor_pass_api\\services\\ivisitorservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|c:\\santoshnew\\visitor_pass_api_28may\\visitor_pass_api\\visitor_pass_api\\view models\\visitorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|solutionrelative:visitor_pass_api\\view models\\visitorviewmodel.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|c:\\santoshnew\\visitor_pass_api_28may\\visitor_pass_api\\visitor_pass_api\\services\\adminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|solutionrelative:visitor_pass_api\\services\\adminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|c:\\santoshnew\\visitor_pass_api_28may\\visitor_pass_api\\visitor_pass_api\\services\\iadminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{F821BD51-225C-4195-81D4-C7A46BFF8CFE}|Visitor_Pass_Api\\Visitor_Pass_Api.csproj|solutionrelative:visitor_pass_api\\services\\iadminservices.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 4,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "VisitorViewModel.cs",
+              "DocumentMoniker": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\View Models\\VisitorViewModel.cs",
+              "RelativeDocumentMoniker": "Visitor_Pass_Api\\View Models\\VisitorViewModel.cs",
+              "ToolTip": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\View Models\\VisitorViewModel.cs",
+              "RelativeToolTip": "Visitor_Pass_Api\\View Models\\VisitorViewModel.cs",
+              "ViewState": "AgIAAAMAAAAAAAAAAAAAACgAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T06:16:41.57Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "IVisitorServices.cs",
+              "DocumentMoniker": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\Services\\IVisitorServices.cs",
+              "RelativeDocumentMoniker": "Visitor_Pass_Api\\Services\\IVisitorServices.cs",
+              "ToolTip": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\Services\\IVisitorServices.cs",
+              "RelativeToolTip": "Visitor_Pass_Api\\Services\\IVisitorServices.cs",
+              "ViewState": "AgIAAAUAAAAAAAAAAAAcwA0AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T06:20:25.907Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "VisitorServices.cs",
+              "DocumentMoniker": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\Services\\VisitorServices.cs",
+              "RelativeDocumentMoniker": "Visitor_Pass_Api\\Services\\VisitorServices.cs",
+              "ToolTip": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\Services\\VisitorServices.cs",
+              "RelativeToolTip": "Visitor_Pass_Api\\Services\\VisitorServices.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAowB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T06:20:39.189Z",
+              "IsPinned": true
+            },
+            {
+              "$type": "Bookmark",
+              "Name": "ST:0:0:{3ae79031-e1bc-11d0-8f78-00a0c9110057}"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "Program.cs",
+              "DocumentMoniker": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\Program.cs",
+              "RelativeDocumentMoniker": "Visitor_Pass_Api\\Program.cs",
+              "ToolTip": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\Program.cs",
+              "RelativeToolTip": "Visitor_Pass_Api\\Program.cs",
+              "ViewState": "AgIAAAkAAAAAAAAAAAAAACEAAAABAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T06:41:08.647Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "AdminController.cs",
+              "DocumentMoniker": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\Controllers\\Visitor Controller\\AdminController.cs",
+              "RelativeDocumentMoniker": "Visitor_Pass_Api\\Controllers\\Visitor Controller\\AdminController.cs",
+              "ToolTip": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\Controllers\\Visitor Controller\\AdminController.cs",
+              "RelativeToolTip": "Visitor_Pass_Api\\Controllers\\Visitor Controller\\AdminController.cs",
+              "ViewState": "AgIAADwAAAAAAAAAAAAmwL4AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:16:44.001Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "AdminServices.cs",
+              "DocumentMoniker": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\Services\\AdminServices.cs",
+              "RelativeDocumentMoniker": "Visitor_Pass_Api\\Services\\AdminServices.cs",
+              "ToolTip": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\Services\\AdminServices.cs",
+              "RelativeToolTip": "Visitor_Pass_Api\\Services\\AdminServices.cs",
+              "ViewState": "AgIAAGQBAAAAAAAAAAAMwH0BAAA2AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:03:31.97Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "IAdminServices.cs",
+              "DocumentMoniker": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\Services\\IAdminServices.cs",
+              "RelativeDocumentMoniker": "Visitor_Pass_Api\\Services\\IAdminServices.cs",
+              "ToolTip": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\Services\\IAdminServices.cs",
+              "RelativeToolTip": "Visitor_Pass_Api\\Services\\IAdminServices.cs",
+              "ViewState": "AgIAAA8AAAAAAAAAAAAmwBwAAAAsAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-28T05:16:03.834Z"
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "VisitorModuleController.cs",
+              "DocumentMoniker": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\Controllers\\Visitor Controller\\VisitorModuleController.cs",
+              "RelativeDocumentMoniker": "Visitor_Pass_Api\\Controllers\\Visitor Controller\\VisitorModuleController.cs",
+              "ToolTip": "C:\\santoshnew\\Visitor_Pass_Api_28May\\Visitor_Pass_Api\\Visitor_Pass_Api\\Controllers\\Visitor Controller\\VisitorModuleController.cs",
+              "RelativeToolTip": "Visitor_Pass_Api\\Controllers\\Visitor Controller\\VisitorModuleController.cs",
+              "ViewState": "AgIAAAYAAAAAAAAAAAAAAB4AAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2026-05-27T06:20:51.764Z"
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}
